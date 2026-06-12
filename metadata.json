@@ -1,0 +1,6 @@
+{
+  "name": "TfL One",
+  "description": "TfL One is the next-generation operating system for Transport for London. Offers real-time AI journey routing, live network operational map, smart Oyster traveler wallet, crowding forecast, and transit control-room telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
